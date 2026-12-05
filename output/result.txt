@@ -1,0 +1,5 @@
+algorithm=Dijkstra
+source=A
+destination=S1
+cost=9
+path=A,C,D,S1
